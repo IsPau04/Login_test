@@ -1,38 +1,75 @@
-.App {
+body {
+  background: #8ab3e0;
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.app-bg {
+  min-height: 100vh;
+  background: #e3f0ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-container {
+  background: #fff;
+  padding: 2rem 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+  max-width: 370px;
+  width: 100%;
+  margin: 2rem;
+}
+
+.login-title {
+  margin-bottom: 1.5rem;
+  color: #003865;
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 1px;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.login-form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #333;
+  font-weight: 500;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.login-form input {
+  width: 100%;
+  padding: 0.5rem 0.8rem;
+  margin-bottom: 1.2rem;
+  border: 1px solid #bdbdbd;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border 0.2s;
+  background: #f7faff;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.login-form input:focus {
+  border: 1.5px solid #1976d2;
+  outline: none;
+  background: #fff;
 }
 
-.App-link {
-  color: #61dafb;
+.login-form button {
+  width: 100%;
+  padding: 0.7rem 0;
+  background: #003865;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.login-form button:disabled {
+  background: #bdbdbd;
+  cursor: not-allowed;
 }
